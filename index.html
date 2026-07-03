@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti Gravity Audio | Hear Beyond Gravity</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Experience luxurious, futuristic sound with Anti Gravity Audio. Premium, active noise-cancelling wireless headphones with spatial audio, 50-hour battery, and sleek glassmorphism design.">
+    <meta name="keywords" content="headphones, wireless audio, active noise cancelling, premium audio, spatial audio, anti gravity audio, high-res sound">
+    <meta name="author" content="Anti Gravity Audio">
+    
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Anti Gravity Audio | Hear Beyond Gravity">
+    <meta property="og:description" content="Experience luxurious, futuristic sound with Anti Gravity Audio. Premium ANC, Spatial Audio, 50-Hour battery life, and exquisite design.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    
+    <!-- Three.js no longer needed - using animated image showcase -->
+
+</head>
+<body>
+
+    <!-- Custom Glowing Cursor -->
+    <div id="custom-cursor"></div>
+    <div id="cursor-glow"></div>
+
+    <!-- Futuristic Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-txt-ag">ANTI GRAVITY</span>
+                <span class="logo-txt-audio">AUDIO</span>
+            </div>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+            <div class="loader-status">INITIALIZING SYSTEM... <span id="loader-percent">0</span>%</div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="glass-header sticky-header">
+        <div class="header-container">
+            <a href="#home" class="logo">
+                <span class="logo-dot"></span>
+                <span class="logo-text">AG<span class="logo-accent">.</span>AUDIO</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="nav-item active" data-page="home">Home</a>
+                <a href="#products" class="nav-item" data-page="products">Shop</a>
+                <a href="#about" class="nav-item" data-page="about">About</a>
+                <a href="#reviews" class="nav-item" data-page="reviews">Reviews</a>
+                <a href="#blog" class="nav-item" data-page="blog">Blog</a>
+                <a href="#contact" class="nav-item" data-page="contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-bar-container">
+                    <input type="text" id="global-search" placeholder="Search audio...">
+                    <button class="search-btn" aria-label="Search"><i data-lucide="search"></i></button>
+                </div>
+                
+                <button class="header-icon-btn" id="wishlist-trigger" aria-label="Wishlist">
+                    <i data-lucide="heart"></i>
+                    <span class="badge" id="wishlist-count">0</span>
+                </button>
+                
+                <button class="header-icon-btn" id="cart-trigger" aria-label="Shopping Cart">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="badge badge-accent" id="cart-count">0</span>
+                </button>
+                
+                <button class="theme-toggle-btn" id="theme-switcher" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+
+                <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="mobile-menu-drawer">
+        <div class="drawer-header">
+            <span class="drawer-title">MENU</span>
+            <button class="drawer-close" id="mobile-close"><i data-lucide="x"></i></button>
+        </div>
+        <nav class="mobile-nav-links">
+            <a href="#home" class="mobile-nav-item active" data-page="home">Home</a>
+            <a href="#products" class="mobile-nav-item" data-page="products">Shop Products</a>
+            <a href="#about" class="mobile-nav-item" data-page="about">Our Story</a>
+            <a href="#reviews" class="mobile-nav-item" data-page="reviews">Reviews</a>
+            <a href="#blog" class="mobile-nav-item" data-page="blog">Journal</a>
+            <a href="#contact" class="mobile-nav-item" data-page="contact">Contact Us</a>
+        </nav>
+        <div class="mobile-drawer-footer">
+            <p>Experience sound without limits.</p>
+            <div class="mobile-socials">
+                <a href="#"><i data-lucide="instagram"></i></a>
+                <a href="#"><i data-lucide="twitter"></i></a>
+                <a href="#"><i data-lucide="youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- SPA Main Content Area -->
+    <main id="app-content">
+        <!-- Rendered dynamically by app.js -->
+    </main>
+
+    <!-- Shopping Cart Drawer -->
+    <div id="cart-drawer" class="drawer drawer-right">
+        <div class="drawer-overlay" id="cart-overlay"></div>
+        <div class="drawer-content">
+            <div class="drawer-header">
+                <span class="drawer-title"><i data-lucide="shopping-bag" class="icon-inline"></i> YOUR CART</span>
+                <button class="drawer-close" id="cart-close"><i data-lucide="x"></i></button>
+            </div>
+            
+            <div class="drawer-body">
+                <div id="cart-items-container" class="cart-items-list">
+                    <!-- Dynamic -->
+                </div>
+                <div id="cart-empty-message" class="cart-empty text-center hidden">
+                    <i data-lucide="shopping-cart" class="empty-cart-icon"></i>
+                    <p class="empty-text">Your gravity well is empty.</p>
+                    <a href="#products" class="btn btn-primary btn-sm drawer-close-trigger">Explore Shop</a>
+                </div>
+            </div>
+            
+            <div class="drawer-footer" id="cart-summary-section">
+                <div class="promo-code-container">
+                    <input type="text" id="promo-input" placeholder="Enter Promo Code (e.g. GRAVITY20)">
+                    <button class="btn btn-outline btn-xs" id="apply-promo">Apply</button>
+                </div>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">$0.00</span>
+                </div>
+                <div class="summary-row discount-row hidden" id="discount-row">
+                    <span>Discount (<span id="discount-percent">0</span>%)</span>
+                    <span id="cart-discount">-$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span class="free-shipping">FREE</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <span id="cart-total">$0.00</span>
+                </div>
+                <button class="btn btn-primary btn-block checkout-btn" id="proceed-checkout">
+                    PROCEED TO CHECKOUT <i data-lucide="arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishlist Drawer -->
+    <div id="wishlist-drawer" class="drawer drawer-right">
+        <div class="drawer-overlay" id="wishlist-overlay"></div>
+        <div class="drawer-content">
+            <div class="drawer-header">
+                <span class="drawer-title"><i data-lucide="heart" class="icon-inline"></i> WISHLIST</span>
+                <button class="drawer-close" id="wishlist-close"><i data-lucide="x"></i></button>
+            </div>
+            
+            <div class="drawer-body">
+                <div id="wishlist-items-container" class="wishlist-items-list">
+                    <!-- Dynamic -->
+                </div>
+                <div id="wishlist-empty-message" class="wishlist-empty text-center hidden">
+                    <i data-lucide="heart" class="empty-wishlist-icon"></i>
+                    <p class="empty-text">No items saved to gravity orbit yet.</p>
+                    <a href="#products" class="btn btn-primary btn-sm drawer-close-trigger">Browse Audio</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Float Buy Now Button (Shows up on Product Detail views) -->
+    <button class="floating-buy-btn hidden" id="float-buy-trigger">
+        <i data-lucide="zap"></i> BUY NOW
+    </button>
+
+    <!-- Interactive AI Sound Recommendation Widget -->
+    <div id="ai-wizard-modal" class="modal-overlay hidden">
+        <div class="modal-card glass-panel">
+            <button class="modal-close" id="close-ai-wizard"><i data-lucide="x"></i></button>
+            <div id="wizard-step-1" class="wizard-step active">
+                <div class="wizard-header">
+                    <i data-lucide="cpu" class="wizard-icon icon-glow"></i>
+                    <h2>AI Sound Profiler</h2>
+                    <p>Answer 3 quick questions and let our AI algorithm match you with the perfect Anti Gravity Audio experience.</p>
+                </div>
+                <div class="wizard-body">
+                    <label class="wizard-label">What is your primary use case?</label>
+                    <div class="wizard-options">
+                        <button class="wizard-opt" data-key="usecase" data-val="studio">Studio & Audio Production</button>
+                        <button class="wizard-opt" data-key="usecase" data-val="travel">Commuting & Travel (ANC focus)</button>
+                        <button class="wizard-opt" data-key="usecase" data-val="gaming">Gaming & Movie Immersion</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="wizard-step-2" class="wizard-step">
+                <div class="wizard-header">
+                    <i data-lucide="sliders" class="wizard-icon icon-glow"></i>
+                    <h2>Sound Profile Preference</h2>
+                    <p>What sound signature resonates with your ears?</p>
+                </div>
+                <div class="wizard-body">
+                    <label class="wizard-label">Select sound signature:</label>
+                    <div class="wizard-options">
+                        <button class="wizard-opt" data-key="signature" data-val="bass">Deep Bass (Punchy, Energetic)</button>
+                        <button class="wizard-opt" data-key="signature" data-val="flat">Neutral/Reference (Accurate, Flat)</button>
+                        <button class="wizard-opt" data-key="signature" data-val="spatial">Spacious/Acoustic (Wide Stage)</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="wizard-step-3" class="wizard-step">
+                <div class="wizard-header">
+                    <i data-lucide="zap" class="wizard-icon icon-glow"></i>
+                    <h2>Lifestyle & Portability</h2>
+                    <p>How do you plan to use them daily?</p>
+                </div>
+                <div class="wizard-body">
+                    <label class="wizard-label">Select your wear duration:</label>
+                    <div class="wizard-options">
+                        <button class="wizard-opt" data-key="wear" data-val="all-day">All-day Wear (Ultra Comfort)</button>
+                        <button class="wizard-opt" data-key="wear" data-val="active">Workouts & Activity (Secure Fit)</button>
+                        <button class="wizard-opt" data-key="wear" data-val="casual">Casual Listening (Compact)</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="wizard-result" class="wizard-step">
+                <div class="wizard-header">
+                    <i data-lucide="check-circle" class="wizard-icon icon-glow-success"></i>
+                    <h2>Match Found!</h2>
+                    <p>Our algorithm recommends the following setup for your ears:</p>
+                </div>
+                <div class="wizard-body" id="wizard-recommendation-content">
+                    <!-- Dynamic recommendation cards go here -->
+                </div>
+                <div class="wizard-footer">
+                    <button class="btn btn-outline" id="restart-wizard">Retake Test</button>
+                    <button class="btn btn-primary" id="view-recommended-btn">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Live Chat Widget -->
+    <div id="chat-container" class="chat-widget-container">
+        <button id="chat-toggle" class="chat-trigger-btn" aria-label="Live Chat">
+            <span class="pulse-ring"></span>
+            <i data-lucide="message-square" class="chat-icon-open"></i>
+            <i data-lucide="x" class="chat-icon-close hidden"></i>
+        </button>
+        <div id="chat-box" class="chat-window glass-panel hidden">
+            <div class="chat-header">
+                <div class="chat-bot-info">
+                    <div class="avatar-glow"></div>
+                    <div>
+                        <h4>Gravity AI</h4>
+                        <span>Online | Core System</span>
+                    </div>
+                </div>
+                <button class="chat-minimize" id="chat-min-btn"><i data-lucide="minus"></i></button>
+            </div>
+            <div class="chat-messages" id="chat-msg-box">
+                <div class="msg bot">
+                    <div class="msg-content">Welcome to Anti Gravity Audio support. I am Gravity AI. How can I assist you on your acoustic journey today?</div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-user-input" placeholder="Type message...">
+                <button id="chat-send-btn" class="chat-send"><i data-lucide="send"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-wrapper"></div>
+
+    <!-- Custom Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/three-scene.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
